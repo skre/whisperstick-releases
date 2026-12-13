@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>WhisperStick</title>
+    <language>de</language>
+    <item>
+      <title>Version 1.0.0</title>
+      <pubDate>Sun, 13 Dec 2026 11:31:51 GMT</pubDate>
+      <sparkle:version>61</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<pre style="font-family: -apple-system; white-space: pre-wrap">WhisperStick 1.0.0 – die erste Version.
+
+- Stick per Kabel einrichten: installieren, WLAN, koppeln
+- Updates für den Stick über das WLAN
+- Transkript und Sprechererkennung auf diesem Mac, Memos mit Apple Intelligence, eigener oder Online-KI
+- Memos bearbeiten, einzelne Stellen im Transkript umhängen
+- Eigene Aufgaben automatisch in Apple Erinnerungen
+- Aufnahmen vom iPhone übernehmen
+- Datenschutz: Auskunft als PDF, Personen entfernen, kurze Aufbewahrung
+- Hilfe in der App (Menü Hilfe)
+
+Benötigt macOS 14 oder neuer und einen M5Stack StickS3.
+</pre>]]></description>
+      <enclosure url="https://github.com/skre/whisperstick-releases/releases/download/v1.0.0/WhisperStick-1.0.0.dmg" type="application/octet-stream" sparkle:edSignature="g7a2LDJeBKTU+tKQSV+IiO+ubG2a6zcPZF7NwVZcOdl46H+JIJWjkm+Q57Pv6SkhG0E7sveXDzKMdV/xXc0TAA==" length="17399306"/>
+    </item>
+  </channel>
+</rss>
