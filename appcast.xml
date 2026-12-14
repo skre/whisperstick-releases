@@ -4,6 +4,26 @@
     <title>WhisperStick</title>
     <language>de</language>
     <item>
+      <title>Version 1.1.0</title>
+      <pubDate>Mon, 14 Dec 2026 15:36:29 GMT</pubDate>
+      <sparkle:version>102</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<pre style="font-family: -apple-system; white-space: pre-wrap">**Neu in WhisperStick 1.1.0**
+
+- **An Notion und Confluence senden:** Memos und Aufgaben landen auf Wunsch automatisch in deinem Notion oder Confluence Cloud.
+- **Lesefassung:** Das Transkript gibt es jetzt auch geglättet zum Lesen, ohne Füllwörter. Das wörtliche bleibt daneben.
+- **Bessere Spracherkennung:** Namen und Fachbegriffe werden richtig geschrieben, Pausen erzeugen keine erfundenen Sätze mehr, Sprecherwechsel mitten im Satz werden erkannt.
+- **Aufnehmen und aktualisieren per Kabel:** Ohne WLAN, etwa im Gäste- oder Firmennetz, nimmt der Stick über das USB-Kabel auf, und Updates für den Stick gehen ebenfalls über das Kabel.
+- **Einfacher einrichten:** WLAN des Macs übernehmen, Liste der WLANs, die der Stick sieht, Warnung bei reinem 5-GHz-WLAN.
+- **Akku:** Der Stick dimmt, schläft nach 5 Minuten ein und wacht mit der Aufnahme-Taste wieder auf.
+- **Außerdem:** Audiodateien aus einem Ordner übernehmen, beim Anmelden starten, Versionsanzeige mit Build-Nummer.
+
+Neue Stick-Software 2.2.3: Die App bietet das Update an, sobald der Stick verbunden ist.
+</pre>]]></description>
+      <enclosure url="https://github.com/skre/whisperstick-releases/releases/download/v1.1.0/WhisperStick-1.1.0.dmg" type="application/octet-stream" sparkle:edSignature="fsCoJnO/QPbJYDN/4R9Bw5e1ddqyunpQHZeU2dPUnHYDE/yeqyKJQEOUgi6QkMbPKCbSuji9A153RBrMyKyyDA==" length="18814699"/>
+    </item>
+    <item>
       <title>Version 1.0.0</title>
       <pubDate>Sun, 13 Dec 2026 11:31:51 GMT</pubDate>
       <sparkle:version>61</sparkle:version>
